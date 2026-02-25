@@ -1,0 +1,124 @@
+/* ==========================================
+   ABOUT SECTION
+   ========================================== */
+.about {
+    background: var(--color-surface);
+}
+
+.about__inner {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: var(--space-xl);
+    align-items: start;
+}
+
+.about__text p {
+    max-width: 540px;
+}
+
+/* Stats */
+.about__highlights {
+    display: flex;
+    gap: var(--space-lg);
+    margin-top: var(--space-lg);
+    padding: var(--space-md) 0;
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.about__highlight {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.about__highlight-value {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    letter-spacing: -0.02em;
+}
+
+.about__highlight-label {
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* Education */
+.about__education {
+    margin-top: var(--space-lg);
+}
+
+.about__education h3 {
+    margin-bottom: var(--space-xs);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-text-muted);
+    font-weight: 600;
+}
+
+.about__edu-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.about__edu-degree {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--color-text-primary);
+}
+
+.about__edu-school {
+    font-size: 0.88rem;
+    color: var(--color-text-muted);
+}
+
+/* Avatar placeholder */
+.about__image {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 0.5rem;
+}
+
+.about__avatar {
+    width: 220px;
+    height: 260px;
+    border-radius: var(--radius-md);
+    background: #e8e8e8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--color-border);
+}
+
+.about__avatar span {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #aaa;
+    letter-spacing: -0.02em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about__inner {
+        grid-template-columns: 1fr;
+    }
+
+    .about__image {
+        order: -1;
+    }
+
+    .about__avatar {
+        width: 140px;
+        height: 160px;
+    }
+
+    .about__highlights {
+        gap: var(--space-md);
+    }
+}

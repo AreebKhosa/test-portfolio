@@ -1,0 +1,137 @@
+/* ==========================================
+   PROJECTS SECTION
+   ========================================== */
+.projects {
+    background: var(--color-surface);
+}
+
+.projects__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-md);
+}
+
+/* Card */
+.project-card {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    transition: box-shadow var(--transition), transform var(--transition);
+}
+
+/* Left accent bar on hover */
+.project-card::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: var(--color-text-primary);
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform 0.25s ease;
+}
+
+.project-card:hover::after {
+    transform: scaleY(1);
+}
+
+.project-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-4px);
+}
+
+/* Card body */
+.project-card__body {
+    padding: var(--space-md);
+    flex: 1;
+}
+
+.project-card__top {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.6rem;
+}
+
+.project-card__icon {
+    font-size: 1.4rem;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.project-card__title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.project-card__desc {
+    font-size: 0.88rem;
+    line-height: 1.7;
+    margin-bottom: var(--space-sm);
+    color: var(--color-text-secondary);
+}
+
+/* Tech tags */
+.project-card__tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.project-card__tag {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    padding: 3px 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 20px;
+    color: #555;
+    background: #f7f7f7;
+    transition: background var(--transition), color var(--transition);
+}
+
+.project-card:hover .project-card__tag {
+    background: #f0f0f0;
+    border-color: #ccc;
+}
+
+/* Card footer links */
+.project-card__links {
+    display: flex;
+    gap: var(--space-sm);
+    padding: 0.8rem var(--space-md);
+    border-top: 1px solid var(--color-border);
+    background: #fafafa;
+}
+
+.project-link {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    transition: color var(--transition);
+    text-decoration: none;
+}
+
+.project-link:hover {
+    color: var(--color-text-primary);
+}
+
+.project-link--primary {
+    color: var(--color-text-primary);
+    font-weight: 600;
+    margin-left: auto;
+}
+
+@media (max-width: 768px) {
+    .projects__grid {
+        grid-template-columns: 1fr;
+    }
+}
